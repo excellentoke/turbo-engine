@@ -1,0 +1,24 @@
+{
+  "name": "Kamera Time & Location Marker",
+  "short_name": "TimeMarker",
+  "description": "Aplikasi kamera web ringan dengan template watermark profesional, nama toko suara, logo galeri, auto-refresh GPS, dan rasio 3:4, 9:16, 14:18.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230b0f14'/%3E%3Cpath d='M170 150l32-42h108l32 42h64a22 22 0 0 1 22 22v192a22 22 0 0 1-22 22H106a22 22 0 0 1-22-22V172a22 22 0 0 1 22-22h64z' fill='none' stroke='%2338bdf8' stroke-width='28'/%3E%3Ccircle cx='256' cy='256' r='68' fill='none' stroke='%2338bdf8' stroke-width='28'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230b0f14'/%3E%3Cpath d='M170 150l32-42h108l32 42h64a22 22 0 0 1 22 22v192a22 22 0 0 1-22 22H106a22 22 0 0 1-22-22V172a22 22 0 0 1 22-22h64z' fill='none' stroke='%2338bdf8' stroke-width='28'/%3E%3Ccircle cx='256' cy='256' r='68' fill='none' stroke='%2338bdf8' stroke-width='28'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
